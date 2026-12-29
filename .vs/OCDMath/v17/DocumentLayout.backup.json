@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\orion\\Documents\\GitHub\\OCDMath\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0D46BF16-DAEE-4C92-AC9E-3394B5E8738E}|OCDMathTest\\OCDMathTest.csproj|c:\\users\\orion\\documents\\github\\ocdmath\\ocdmathtest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D46BF16-DAEE-4C92-AC9E-3394B5E8738E}|OCDMathTest\\OCDMathTest.csproj|solutionrelative:ocdmathtest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8156205-F534-4C93-B9C6-DB324A8EF6FF}|OCDMath\\OCDMath.csproj|c:\\users\\orion\\documents\\github\\ocdmath\\ocdmath\\units\\unitrange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8156205-F534-4C93-B9C6-DB324A8EF6FF}|OCDMath\\OCDMath.csproj|solutionrelative:ocdmath\\units\\unitrange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8156205-F534-4C93-B9C6-DB324A8EF6FF}|OCDMath\\OCDMath.csproj|c:\\users\\orion\\documents\\github\\ocdmath\\ocdmath\\units\\unitdouble.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8156205-F534-4C93-B9C6-DB324A8EF6FF}|OCDMath\\OCDMath.csproj|solutionrelative:ocdmath\\units\\unitdouble.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8156205-F534-4C93-B9C6-DB324A8EF6FF}|OCDMath\\OCDMath.csproj|c:\\users\\orion\\documents\\github\\ocdmath\\ocdmath\\doublemath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8156205-F534-4C93-B9C6-DB324A8EF6FF}|OCDMath\\OCDMath.csproj|solutionrelative:ocdmath\\doublemath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitRange.cs",
+              "DocumentMoniker": "C:\\Users\\orion\\Documents\\GitHub\\OCDMath\\OCDMath\\Units\\UnitRange.cs",
+              "RelativeDocumentMoniker": "OCDMath\\Units\\UnitRange.cs",
+              "ToolTip": "C:\\Users\\orion\\Documents\\GitHub\\OCDMath\\OCDMath\\Units\\UnitRange.cs",
+              "RelativeToolTip": "OCDMath\\Units\\UnitRange.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAEAAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-19T03:47:32.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DoubleMath.cs",
+              "DocumentMoniker": "C:\\Users\\orion\\Documents\\GitHub\\OCDMath\\OCDMath\\DoubleMath.cs",
+              "RelativeDocumentMoniker": "OCDMath\\DoubleMath.cs",
+              "ToolTip": "C:\\Users\\orion\\Documents\\GitHub\\OCDMath\\OCDMath\\DoubleMath.cs",
+              "RelativeToolTip": "OCDMath\\DoubleMath.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-19T02:13:17.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\orion\\Documents\\GitHub\\OCDMath\\OCDMathTest\\Program.cs",
+              "RelativeDocumentMoniker": "OCDMathTest\\Program.cs",
+              "ToolTip": "C:\\Users\\orion\\Documents\\GitHub\\OCDMath\\OCDMathTest\\Program.cs",
+              "RelativeToolTip": "OCDMathTest\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T02:52:44.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitDouble.cs",
+              "DocumentMoniker": "C:\\Users\\orion\\Documents\\GitHub\\OCDMath\\OCDMath\\Units\\UnitDouble.cs",
+              "RelativeDocumentMoniker": "OCDMath\\Units\\UnitDouble.cs",
+              "ToolTip": "C:\\Users\\orion\\Documents\\GitHub\\OCDMath\\OCDMath\\Units\\UnitDouble.cs",
+              "RelativeToolTip": "OCDMath\\Units\\UnitDouble.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAcwGcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T02:38:31.41Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

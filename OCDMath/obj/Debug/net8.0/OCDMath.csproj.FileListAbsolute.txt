@@ -1,0 +1,10 @@
+C:\Users\orion\Documents\GitHub\OCDMath\OCDMath\obj\Debug\net8.0\OCDMath.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\orion\Documents\GitHub\OCDMath\OCDMath\obj\Debug\net8.0\OCDMath.csproj.CoreCompileInputs.cache
+C:\Users\orion\Documents\GitHub\OCDMath\OCDMath\obj\Debug\net8.0\OCDMath.sourcelink.json
+C:\Users\orion\Documents\GitHub\OCDMath\OCDMath\bin\Debug\net8.0\OCDMath.deps.json
+C:\Users\orion\Documents\GitHub\OCDMath\OCDMath\bin\Debug\net8.0\OCDMath.dll
+C:\Users\orion\Documents\GitHub\OCDMath\OCDMath\bin\Debug\net8.0\OCDMath.pdb
+C:\Users\orion\Documents\GitHub\OCDMath\OCDMath\obj\Debug\net8.0\OCDMath.dll
+C:\Users\orion\Documents\GitHub\OCDMath\OCDMath\obj\Debug\net8.0\refint\OCDMath.dll
+C:\Users\orion\Documents\GitHub\OCDMath\OCDMath\obj\Debug\net8.0\OCDMath.pdb
+C:\Users\orion\Documents\GitHub\OCDMath\OCDMath\obj\Debug\net8.0\ref\OCDMath.dll
